@@ -202,7 +202,7 @@ sudo apt install -y amass findomain massdns whois wafw00f whatweb
 ```
 ### Setup
 ```
-git clone https://github.com/yourusername/TheN0thing.git
+git clone https://github.com/thenothing0/TheN0thing.git
 cd TheN0thing
 chmod +x TheN0thing.sh
 ./TheN0thing.sh --help
