@@ -189,7 +189,7 @@ go install -v github.com/projectdiscovery/naabu/v2/cmd/naabu@latest
 go install -v github.com/projectdiscovery/nuclei/v3/cmd/nuclei@latest
 go install -v github.com/projectdiscovery/mapcidr/cmd/mapcidr@latest
 go install -v github.com/projectdiscovery/asnmap/cmd/asnmap@latest
-go install -v github.com/projectdiscovery/chaos-client/cmd/chaos@latest``
+go install -v github.com/projectdiscovery/chaos-client/cmd/chaos@latest
 go install -v github.com/tomnomnom/assetfinder@latest
 go install -v github.com/jaeles-project/gospider@latest
 go install -v github.com/haccer/subjack@latest
